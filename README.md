@@ -20,7 +20,8 @@
 
 ## Project Screenshot
 
-<img width="1913" height="1080" alt="scr1" src="https://github.com/user-attachments/assets/bf3b1462-43c9-46ea-ae03-a21f9438aa72" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 235159" src="https://github.com/user-attachments/assets/3f91e77b-5eb3-45f5-8f45-120c11d75165" />
+
 
 <img width="1912" height="1070" alt="scr2" src="https://github.com/user-attachments/assets/4cfe8466-cd1c-4082-a43f-98a92a382bf7" />
 
