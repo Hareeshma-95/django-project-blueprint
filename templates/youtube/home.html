@@ -1,3 +1,4 @@
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -6,27 +7,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YouTube Home Page</title>
     <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <script src="{% static 'js/youtube.js' %}"></script>
 </head>
 <body>
 
     <!-- Header -->
     <header class="header">
 
-        <div class="logo-section">
+        <div class="logo">
             <span class="menu">☰</span>
-            <h2><span class="youtube-icon">▶</span> YouTube</h2>
+            <span class="youtube-icon">▶</span>
+            <h2>YouTube</h2>
         </div>
 
-        <div class="search-section">
+        <div class="search-box">
             <input type="text" placeholder="Search">
-            <button>⌕</button>
-            <span class="mic">🎤</span>
+            <button>🔍</button>
         </div>
 
-        <div class="profile-section">
-            <button class="create">+ Create</button>
+        <div class="profile">
+            <button>＋ Create</button>
             <span>🔔</span>
-            <img src="https://i.pravatar.cc/40" alt="Profile">
+            <img src="https://i.pravatar.cc/40?img=5" alt="Profile">
         </div>
 
     </header>
@@ -34,57 +36,29 @@
     <!-- Sidebar -->
     <aside class="sidebar">
 
-        <div class="side-item active">
-            <span>⌂</span> Home
-        </div>
-
-        <div class="side-item">
-            <span>▶</span> Shorts
-        </div>
-
-        <div class="side-item">
-            <span>▣</span> Subscriptions
-        </div>
+        <a href="#">🏠 Home</a>
+        <a href="#">▶ Shorts</a>
+        <a href="#">📺 Subscriptions</a>
 
         <hr>
 
         <h3>You ></h3>
 
-        <div class="side-item">
-            <span>◷</span> History
-        </div>
-
-        <div class="side-item">
-            <span>▤</span> Playlists
-        </div>
-
-        <div class="side-item">
-            <span>◉</span> Your videos
-        </div>
-
-        <div class="side-item">
-            <span>⏱</span> Watch later
-        </div>
-
-        <div class="side-item">
-            <span>♡</span> Liked videos
-        </div>
+        <a href="#">👤 Your Channel</a>
+        <a href="#">🕘 History</a>
+        <a href="#">📋 Playlists</a>
+        <a href="#">🎥 Your Videos</a>
+        <a href="#">⏰ Watch Later</a>
+        <a href="#">👍 Liked Videos</a>
 
         <hr>
 
         <h3>Explore</h3>
 
-        <div class="side-item">
-            <span>🔥</span> Trending
-        </div>
-
-        <div class="side-item">
-            <span>🎵</span> Music
-        </div>
-
-        <div class="side-item">
-            <span>🎮</span> Gaming
-        </div>
+        <a href="#">🔥 Trending</a>
+        <a href="#">🎵 Music</a>
+        <a href="#">🎮 Gaming</a>
+        <a href="#">📰 News</a>
 
     </aside>
 
@@ -93,88 +67,99 @@
 
         <!-- Categories -->
         <div class="categories">
-            <button class="selected">All</button>
+            <button class="active">All</button>
             <button>Music</button>
             <button>Gaming</button>
             <button>Live</button>
-            <button>News</button>
-            <button>Cooking</button>
-            <button>Comedy</button>
-            <button>Technology</button>
-            <button>Recently uploaded</button>
+            <button>Python</button>
+            <button>JavaScript</button>
+            <button>Web Development</button>
+            <button>Recently Uploaded</button>
+            <button>Watched</button>
         </div>
 
         <!-- Videos -->
         <section class="video-container">
 
+     {% load static %}
+
+<div class="video-card"
+     data-video="{% static 'img/port_video.mp4' %}">
+
+    <img src="{% static 'img/port_thumbnail.png' %}"
+         alt="Google Maps Tutorial">
+
+    <div class="video-info">
+        <div class="channel-icon">T</div>
+        <div>
+            <h3>Portfolio Demo</h3>
+            <p>Hareeshma.H</p>
+            <p>120K views • 2 days ago</p>
+        </div>
+    </div>
+</div>
+
             <div class="video-card">
-                 <img src="{% static 'img/nature3.jpg' %}" alt="Video thumbnail">
-                <div class="video-details">
-                    <div class="channel-logo">T</div>
+                <img src="https://picsum.photos/seed/video2/500/280"
+                     alt="Video thumbnail">
+                <div class="video-info">
+                    <div class="channel-icon">M</div>
                     <div>
-                        <h3>Learn HTML and CSS for Beginners</h3>
-                        <p>Tech Tutorials</p>
-                        <p>120K views · 2 days ago</p>
+                        <h3>Top 10 Beautiful Places in India</h3>
+                        <p>Travel World</p>
+                        <p>500K views • 1 week ago</p>
                     </div>
                 </div>
             </div>
 
             <div class="video-card">
-                 <img src="{% static 'img/nature4.jfif' %}" alt="Video thumbnail">
-                <div class="video-details">
-                    <div class="channel-logo">M</div>
+                <img src="https://picsum.photos/seed/video3/500/280"
+                     alt="Video thumbnail">
+                <div class="video-info">
+                    <div class="channel-icon">C</div>
                     <div>
-                        <h3>Beautiful Nature and Relaxing Music</h3>
-                        <p>Nature World</p>
-                        <p>1.2M views · 1 week ago</p>
+                        <h3>Python Full Stack Development Course</h3>
+                        <p>Code With Us</p>
+                        <p>250K views • 3 days ago</p>
                     </div>
                 </div>
             </div>
 
             <div class="video-card">
-                 <img src="{% static 'img/nature4.jfif' %}" alt="Video thumbnail">>
-                <div class="video-details">
-                    <div class="channel-logo">C</div>
+                <img src="https://picsum.photos/seed/video4/500/280"
+                     alt="Video thumbnail">
+                <div class="video-info">
+                    <div class="channel-icon">M</div>
                     <div>
-                        <h3>JavaScript Full Course for Beginners</h3>
-                        <p>Coding Academy</p>
-                        <p>500K views · 5 days ago</p>
+                        <h3>Relaxing Music for Study and Focus</h3>
+                        <p>Music Studio</p>
+                        <p>1M views • 5 days ago</p>
                     </div>
                 </div>
             </div>
 
             <div class="video-card">
-                <img src="{% static 'img/nature4.jfif' %}" alt="Video thumbnail">
-                <div class="video-details">
-                    <div class="channel-logo">F</div>
+                <img src="https://picsum.photos/seed/video5/500/280"
+                     alt="Video thumbnail">
+                <div class="video-info">
+                    <div class="channel-icon">D</div>
                     <div>
-                        <h3>Easy and Delicious Homemade Recipes</h3>
-                        <p>Food Corner</p>
-                        <p>80K views · 3 days ago</p>
+                        <h3>JavaScript Complete Tutorial</h3>
+                        <p>Developer Zone</p>
+                        <p>90K views • 4 days ago</p>
                     </div>
                 </div>
             </div>
 
             <div class="video-card">
-                <img src="{% static 'img/nature4.jfif' %}" alt="Video thumbnail">
-                <div class="video-details">
-                    <div class="channel-logo">T</div>
+                <img src="https://picsum.photos/seed/video6/500/280"
+                     alt="Video thumbnail">
+                <div class="video-info">
+                    <div class="channel-icon">F</div>
                     <div>
-                        <h3>Top 10 Travel Destinations in India</h3>
-                        <p>Travel Diaries</p>
-                        <p>250K views · 1 month ago</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="video-card">
-                 <img src="{% static 'img/nature4.jfif' %}" alt="Video thumbnail">
-                <div class="video-details">
-                    <div class="channel-logo">G</div>
-                    <div>
-                        <h3>Best Gaming Moments of 2026</h3>
-                        <p>Gaming Zone</p>
-                        <p>900K views · 4 days ago</p>
+                        <h3>Delicious Homemade Food Recipes</h3>
+                        <p>Food Kitchen</p>
+                        <p>700K views • 1 month ago</p>
                     </div>
                 </div>
             </div>
@@ -182,6 +167,13 @@
         </section>
 
     </main>
+<!-- portfolio video popup -->
+ <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">&times;</button>
 
+        <div id="playerContainer"></div>
+    </div>
+</div>
 </body>
 </html>

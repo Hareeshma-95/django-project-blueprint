@@ -23,82 +23,76 @@ body {
     position: fixed;
     top: 0;
     width: 100%;
-    z-index: 100;
+    z-index: 10;
 }
 
-.logo-section {
+.logo {
     display: flex;
     align-items: center;
-    gap: 25px;
-}
-
-.logo-section h2 {
-    font-size: 23px;
+    gap: 10px;
 }
 
 .menu {
-    font-size: 23px;
+    font-size: 22px;
     cursor: pointer;
+    margin-right: 12px;
 }
 
 .youtube-icon {
     background-color: red;
-    padding: 5px 7px;
-    border-radius: 7px;
-    font-size: 15px;
-}
-
-.search-section {
-    display: flex;
-    align-items: center;
-    width: 45%;
-}
-
-.search-section input {
-    width: 85%;
-    padding: 12px 20px;
-    border: 1px solid #333;
-    border-radius: 25px 0 0 25px;
-    background-color: #121212;
     color: white;
+    padding: 5px 8px;
+    border-radius: 7px;
+}
+
+.logo h2 {
+    font-size: 21px;
+}
+
+.search-box {
+    display: flex;
+    width: 40%;
+    height: 40px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 18px;
+    border: 1px solid #303030;
+    background: #121212;
+    color: white;
+    border-radius: 25px 0 0 25px;
+    outline: none;
     font-size: 16px;
 }
 
-.search-section button {
-    padding: 10px 25px;
-    background-color: #222;
-    border: 1px solid #333;
+.search-box button {
+    width: 65px;
+    border: 1px solid #303030;
+    background: #222;
     color: white;
-    font-size: 20px;
     border-radius: 0 25px 25px 0;
     cursor: pointer;
 }
 
-.mic {
-    margin-left: 15px;
-    background-color: #222;
-    padding: 10px;
-    border-radius: 50%;
-}
-
-.profile-section {
+.profile {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 20px;
 }
 
-.profile-section img {
+.profile button {
+    padding: 10px 15px;
+    background: #272727;
+    border: none;
+    color: white;
+    border-radius: 20px;
+}
+
+.profile img {
     width: 35px;
     height: 35px;
     border-radius: 50%;
-}
-
-.create {
-    background-color: #222;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 20px;
 }
 
 /* Sidebar */
@@ -113,41 +107,33 @@ body {
     overflow-y: auto;
 }
 
-.side-item {
-    padding: 13px 12px;
+.sidebar a {
+    display: block;
+    padding: 13px;
+    color: white;
+    text-decoration: none;
     border-radius: 10px;
-    margin-bottom: 5px;
-    cursor: pointer;
     font-size: 14px;
 }
 
-.side-item span {
-    margin-right: 18px;
-    font-size: 18px;
-}
-
-.side-item:hover {
-    background-color: #272727;
-}
-
-.active {
+.sidebar a:hover {
     background-color: #272727;
 }
 
 .sidebar h3 {
-    margin: 15px 10px;
+    padding: 15px 10px;
     font-size: 16px;
 }
 
 .sidebar hr {
-    border: 1px solid #333;
+    border: 1px solid #303030;
     margin: 15px 0;
 }
 
 /* Main Content */
 
 .main-content {
-    margin-left: 220px;
+    margin-left: 240px;
     padding: 85px 25px 30px;
 }
 
@@ -158,32 +144,28 @@ body {
     gap: 12px;
     margin-bottom: 25px;
     overflow-x: auto;
-    position: sticky;
-    top: 65px;
-    background-color: #0f0f0f;
-    padding: 10px 0;
-    z-index: 10;
+    padding-bottom: 10px;
 }
 
 .categories button {
-    background-color: #272727;
+    background: #272727;
     color: white;
     border: none;
     padding: 10px 16px;
     border-radius: 8px;
     white-space: nowrap;
     cursor: pointer;
-    font-size: 14px;
 }
 
 .categories button:hover {
-    background-color: #444;
+    background: #3f3f3f;
 }
 
-.categories .selected {
-    background-color: white;
+.categories .active {
+    background: white;
     color: black;
 }
+/* portfolio video section starts */
 
 /* Video Grid */
 
@@ -199,39 +181,43 @@ body {
 
 .video-card > img {
     width: 100%;
-    height: 190px;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: 12px;
 }
 
-.video-details {
+.video-card > img:hover {
+    border-radius: 0;
+}
+
+.video-info {
     display: flex;
     gap: 12px;
     margin-top: 12px;
 }
 
-.channel-logo {
+.channel-icon {
     width: 38px;
     height: 38px;
-    min-width: 38px;
-    background-color: #444;
-    border-radius: 50%;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
+    background: #555;
+    border-radius: 50%;
     font-weight: bold;
 }
 
-.video-details h3 {
+.video-info h3 {
     font-size: 15px;
-    line-height: 22px;
+    line-height: 21px;
     margin-bottom: 7px;
 }
 
-.video-details p {
+.video-info p {
     color: #aaa;
     font-size: 13px;
-    margin-bottom: 4px;
+    line-height: 20px;
 }
 
 /* Responsive Design */
@@ -242,11 +228,11 @@ body {
     }
 
     .sidebar {
-        width: 180px;
+        width: 190px;
     }
 
     .main-content {
-        margin-left: 180px;
+        margin-left: 200px;
     }
 }
 
@@ -264,21 +250,103 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .search-section {
-        width: 50%;
+    .search-box {
+        width: 45%;
     }
 
-    .search-section input {
-        width: 100%;
-    }
-
-    .profile-section .create,
-    .profile-section span,
-    .mic {
+    .profile button,
+    .profile span {
         display: none;
     }
 
-    .logo-section {
-        gap: 10px;
+    .header {
+        padding: 0 12px;
     }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+}
+.video-card video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+.video-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    width: 75%;
+    max-width: 900px;
+    position: relative;
+}
+
+#playerContainer video {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+}
+.video-card > img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.video-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    width: 80%;
+    max-width: 900px;
+    position: relative;
+}
+
+#playerContainer video {
+    width: 100%;
+    display: block;
+}
+
+.close-btn {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
 }
